@@ -1,0 +1,16 @@
+ .nav-item{
+    background: fixed;
+ }
+
+#my-site{
+    height: 600px;
+    background-color: black;
+    text-align: center;
+    padding-top:200px ;
+}
+
+.footer{
+    background-color: black;
+}
+ 
+ 
